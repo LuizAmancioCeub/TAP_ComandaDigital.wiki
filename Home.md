@@ -15,5 +15,6 @@
         3. Comunidade e Ecossistema: Java tem uma grande comunidade de desenvolvedores em todo o mundo, bem como uma ampla gama de ferramentas de 
            desenvolvimento, estruturas (frameworks) e bibliotecas de terceiros, que facilitam o desenvolvimento de aplicativos.
 
+### 1.1 Spring Boot
 
-  
+> Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
