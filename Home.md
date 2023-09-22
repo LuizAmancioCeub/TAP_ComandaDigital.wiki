@@ -18,3 +18,14 @@
 ### 1.1 Spring Boot
 
 > Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
+
+ * Pontos Fortes: 
+
+        1. Facilidade de Configuração: O Spring Boot simplifica a configuração do aplicativo, eliminando a necessidade de configurações XML extensas. A 
+           maioria das configurações pode ser feita por meio de anotações e arquivos de propriedades, o que torna o desenvolvimento mais ágil.
+
+        2. Spring Ecosystem: Ele é baseado no framework Spring, aproveitando todas as funcionalidades e bibliotecas do ecossistema Spring, incluindo o Spring Data, Spring Security e muito mais.
+        
+        3. Convenções de Estrutura de Diretórios: O Spring Boot segue convenções de estrutura de diretórios que ajudam os desenvolvedores a organizar seu código de maneira consistente e intuitiva.
+
+      
