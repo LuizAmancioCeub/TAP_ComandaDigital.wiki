@@ -44,5 +44,19 @@
         
         3. Comunidade ativa: O Angular tem uma comunidade ativa de desenvolvedores que fornecem suporte, tutoriais e bibliotecas. Isso torna mais fácil para os desenvolvedores aprenderem e usar o Angular.
 
+## 3. MySQL:
+
+> O MySQL é um sistema de gerenciamento de banco de dados relacional (SGBD) de código aberto desenvolvido pela Oracle Corporation. É um dos SGBDs mais populares do mundo, sendo usado por milhões de sites e aplicativos.
+
+* Vantagens: 
+
+        1. Desempenho: O MySQL é conhecido por seu alto desempenho, especialmente em aplicações web.
+
+        2. Facilidade de uso: O MySQL é relativamente fácil de usar, mesmo para desenvolvedores iniciantes.
+        
+        3. Segurança: O MySQL oferece uma variedade de recursos de segurança para proteger os dados.
+
+        4. Custo: O MySQL é um software gratuito para uso não comercial.
+
 
       
