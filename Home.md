@@ -15,6 +15,14 @@
         3. Comunidade e Ecossistema: Java tem uma grande comunidade de desenvolvedores em todo o mundo, bem como uma ampla gama de ferramentas de 
            desenvolvimento, estruturas (frameworks) e bibliotecas de terceiros, que facilitam o desenvolvimento de aplicativos.
 
+
+>  Documentação oficial: Referência da linguagem: https://docs.oracle.com/javase/8/docs/api/
+Referência da API: https://docs.oracle.com/javase/8/docs/api/java/
+Tutoriais: https://docs.oracle.com/javase/tutorial/
+Exemplos: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html
+
+
+
 ### 1.1 Spring Boot
 
 > Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
@@ -27,6 +35,11 @@
         2. Spring Ecosystem: Ele é baseado no framework Spring, aproveitando todas as funcionalidades e bibliotecas do ecossistema Spring, incluindo o Spring Data, Spring Security e muito mais.
         
         3. Convenções de Estrutura de Diretórios: O Spring Boot segue convenções de estrutura de diretórios que ajudam os desenvolvedores a organizar seu código de maneira consistente e intuitiva.
+
+> Documentação Oficial: Referência: https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
+Guia de início rápido: https://spring.io/guides/gs/spring-boot/
+Tutoriais: https://spring.io/guides/tutorials/
+Exemplos: https://spring.io/guides/gs/spring-boot/
 
 ### 1.2 API REST
 
@@ -58,6 +71,11 @@
         
         3. Comunidade ativa: O Angular tem uma comunidade ativa de desenvolvedores que fornecem suporte, tutoriais e bibliotecas. Isso torna mais fácil para os desenvolvedores aprenderem e usar o Angular.
 
+> Documentação Oficial: Referência: https://angular.io/docs/ts/latest/api/
+Guia de início rápido: https://angular.io/docs/ts/latest/tutorial/
+Tutoriais: https://angular.io/docs/ts/latest/tutorial/
+Exemplos: https://angular.io/docs/ts/latest/tutorial/
+
 ## 3. MySQL:
 
 > O MySQL é um sistema de gerenciamento de banco de dados relacional (SGBD) de código aberto desenvolvido pela Oracle Corporation. É um dos SGBDs mais populares do mundo, sendo usado por milhões de sites e aplicativos.
@@ -71,6 +89,11 @@
         3. Segurança: O MySQL oferece uma variedade de recursos de segurança para proteger os dados.
 
         4. Custo: O MySQL é um software gratuito para uso não comercial.
+
+> Documentação Oficial: Manual de referência: https://dev.mysql.com/doc/refman/8.0/en/
+Guia de início rápido: https://dev.mysql.com/doc/refman/8.0/en/tutorial.html
+Tutoriais: https://dev.mysql.com/doc/refman/8.0/en/tutorial.html
+Exemplos: https://dev.mysql.com/doc/refman/8.0/en/examples.html
 
 
       
