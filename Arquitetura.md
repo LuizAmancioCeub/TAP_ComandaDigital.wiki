@@ -42,7 +42,7 @@ EX:
     |
     |
     |
-    Java
+    Spring Boot
     |
     |
     |
