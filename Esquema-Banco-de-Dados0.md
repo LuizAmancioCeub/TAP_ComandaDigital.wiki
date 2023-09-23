@@ -1,160 +1,97 @@
-> O esquema de banco de dados apresentado, é para um sistema de Cardápio e Comandas Digital em um restaurante ou estabelecimentos semelhantes. Ele contém várias tabelas que armazenam informações relacionadas a diferentes aspectos do funcionamento do restaurante, como garçons, mesas, pedidos, itens do cardápio, clientes, etc. 
+## 1. Java:
+> A linguagem Java é uma linguagem de programação de alto nível, orientada a objetos, desenvolvida pela Sun Microsystems (agora parte da Oracle Corporation) na década de 1990. Ela é conhecida por ser portátil, robusta, segura e amplamente utilizada em uma variedade de aplicações, desde desenvolvimento de software para dispositivos embarcados até desenvolvimento de aplicativos empresariais complexos.
+
+  * Vantagens: 
+
+        1. Portabilidade: Uma das maiores vantagens do Java é sua portabilidade. O código Java é compilado para bytecode, que é executado na máquina 
+            virtual Java (JVM). Isso significa que um programa Java pode ser executado em qualquer plataforma que tenha uma JVM disponível, tornando-o 
+            altamente portátil.
+
+        2. Orientação a Objetos: Java é uma linguagem orientada a objetos, o que promove a reutilização de código, modularidade e facilita o 
+            desenvolvimento de software escalável e de fácil manutenção. 
+        
+        3. Comunidade e Ecossistema: Java tem uma grande comunidade de desenvolvedores em todo o mundo, bem como uma ampla gama de ferramentas de 
+           desenvolvimento, estruturas (frameworks) e bibliotecas de terceiros, que facilitam o desenvolvimento de aplicativos.
 
 
-#  Modelagem de Dados
-![Modelagem](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/221b0bf6-b7e3-43a5-a2d7-17700b5f5b67)
-
-## Descrição das Tabelas e Relacionamentos
-
-### 1. TB01_Perfil:
- - Armazena informações sobre os perfis de usuário. Cada perfil tem um número de perfil (NU_PERFIL) e um nome de perfil (PERFIL). Isso pode ser usado para categorizar os usuários, como garçons, gerentes, caixas, etc.
-
-    #### 1.1. Relacionamento: 
-
-     - 1 perfil para muitos usuários, o que significa que vários usuários podem ter o mesmo perfil.
-
-***
+>  Documentação oficial: Referência da linguagem: https://docs.oracle.com/javase/8/docs/api/
+Referência da API: https://docs.oracle.com/javase/8/docs/api/java/
+Tutoriais: https://docs.oracle.com/javase/tutorial/
+Exemplos: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html
 
 
-### 2. TB05_Garcom: 
- - Armazena informações sobre os garçons, como número de garçom (NU_GARCOM), CPF, nome, telefone, matrícula e o número de perfil (NU_PERFIL) que faz 
-   referência à tabela TB01_Perfil. Ela também possui uma relação com a tabela TB07_Mesa através da chave NU_GARCOM.
 
-    #### 2.1. Relacionamento:
- 
-     - Entre a TB01_Perfil é de muitos garçons para 1 perfil. Isso significa que muitos garçons podem ter o mesmo perfil. A cardinalidade entre esta 
-       tabela e a TB07_Mesa é de muitos garçons para 1 mesa, o que indica que um garçom pode ser responsável por muitas mesas.
+### 1.1 Spring Boot
 
-***
+> Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
 
-### 3. TB13_Status: 
- - Essa tabela contém informações sobre os status que podem ser atribuídos a várias partes do sistema, como mesas, comandas, pedidos, itens, etc. Cada 
-   status tem um número de status (NU_STATUS) e um nome de status (STATUS).
+ * Vantagens: 
 
-    #### 3.1. Relacionamento: 
-    
-     - A cardinalidade entre esta tabela e outras tabelas que fazem referência a status é de 1 para muitos. Isso significa que um status pode ser 
-       atribuído a muitos registros em outras tabelas, como mesas, comandas, pedidos, itens, etc
+        1. Facilidade de Configuração: O Spring Boot simplifica a configuração do aplicativo, eliminando a necessidade de configurações XML extensas. A 
+           maioria das configurações pode ser feita por meio de anotações e arquivos de propriedades, o que torna o desenvolvimento mais ágil.
 
-***
-		
-### 4. TB07_Mesa: 
- - Armazena informações sobre as mesas do restaurante, incluindo um número de mesa (NU_MESA), um QR code para identificação, o número do garçom 
-   responsável (NU_GARCOM) e o número do status (NU_STATUS). Possui relacionamentos com as tabelas TB05_Garcom e TB13_Status.
+        2. Spring Ecosystem: Ele é baseado no framework Spring, aproveitando todas as funcionalidades e bibliotecas do ecossistema Spring, incluindo o Spring Data, Spring Security e muito mais.
+        
+        3. Convenções de Estrutura de Diretórios: O Spring Boot segue convenções de estrutura de diretórios que ajudam os desenvolvedores a organizar seu código de maneira consistente e intuitiva.
 
-    #### 4.1. Relacionamento: 
+> Documentação Oficial: Referência: https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
+Guia de início rápido: https://spring.io/guides/gs/spring-boot/
+Tutoriais: https://spring.io/guides/tutorials/
+Exemplos: https://spring.io/guides/gs/spring-boot/
 
-     - A cardinalidade entre esta tabela e a TB05_Garcom é de 1 mesa para 1 garçom, indicando que cada mesa está associada a um único garçom. A 
-       cardinalidade entre esta tabela e a TB13_Status é de 1 mesa para 1 status, o que significa que cada mesa tem um único status.
+### 1.2 API REST
 
-***
+> Uma API REST é uma interface de programação de aplicações que segue os princípios da arquitetura REST. REST é um acrônimo de Representational State Transfer, que é um estilo de arquitetura de software que define como os recursos são representados e transferidos em uma rede.
 
-### 5. TB08_Comanda: 
- - Contém informações sobre as comandas abertas pelos clientes, incluindo um número de comanda (NU_COMANDA), o valor total da comanda (VALOR_TOTAL), o 
-   número do status (NU_STATUS) e o número do Cliente(NU_CLIENTE) . O status pode indicar se a comanda está aberta, fechada, etc. Há uma relação com a 
-   tabela TB13_Status.
-    
-    #### 5.1. Relacionamento: 
+* Vantagens: 
 
-     - A cardinalidade entre esta tabela e a TB13_Status é de muitas comandas para 1 status, o que indica que várias comandas podem ter o mesmo status. A 
-       cardinalidade entre esta tabela e a tabela TB06_Cliente é de 1 para 1, significando que cada cliente está associado a apenas uma comanda e cada 
-       comanda associada a um cliente.
+        1. Simplicidade: As APIs REST são relativamente simples de implementar e usar.
 
-***
+        2. Portabilidade: As APIs REST são portáteis entre diferentes plataformas e linguagens de programação.
+        
+        3. Escalabilidade: As APIs REST são escaláveis ​​para lidar com um grande número de solicitações.
+      
+        4. Segurança: As APIs REST podem ser protegidas usando uma variedade de mecanismos de segurança.
 
-### 6. TB06_Cliente: 
- - Armazena informações sobre os clientes, incluindo número de cliente (NU_CLIENTE), CPF, nome, telefone, senha, número de mesa (NU_MESA), número de 
-   perfil (NU_PERFIL) e número de comanda (NU_COMANDA). Essa tabela permite associar clientes a mesas, comandas e perfis.
-    
-    #### 6.1. Relacionamento: 
+## 2. Angular:
+> O Angular é um framework de desenvolvimento de aplicações web de código aberto baseado em TypeScript. Ele é usado para criar aplicativos web single-page (SPAs), que são aplicativos que carregam apenas uma página inicial e, em seguida, atualizam o conteúdo da página sem recarregá-la.
 
-     - A cardinalidade entre esta tabela e a TB07_Mesa é de 1 cliente para N mesa, significando que cada cliente está associado a uma única mesa e cada 
-       mesa poderá ser associada a vários clientes. A cardinalidade entre esta tabela e a TB01_Perfil é de muitos clientes para 1 perfil, indicando que 
-       vários clientes podem ter o mesmo perfil.
+ * Vantagens: 
 
-***
+        1. Desenvolvimento rápido e eficiente: O Angular fornece uma série de recursos que ajudam os desenvolvedores a criar aplicativos web rapidamente 
+           e de forma eficiente. Esses recursos incluem:
 
-### 7. TB12_Categoria: 
- - Essa tabela contém informações sobre categorias de itens do cardápio, como bebidas, sobremesas, etc. Cada categoria possui um número de categoria 
-   (NU_CATEGORIA) e um nome de categoria (CATEGORIA).
+             * Templates: Os templates permitem que os desenvolvedores separem a lógica da apresentação, tornando o código mais fácil de manter e entender.
+             * Data binding: O data binding permite que os desenvolvedores sincronizem os dados da view com os dados do modelo, tornando o código mais conciso e fácil de manter.
+             * Componentes: Os componentes permitem que os desenvolvedores reutilizem o código, tornando o código mais modular e gerenciável.
 
-    #### 7.1. Relacionamento: 
+        2. Boas práticas de desenvolvimento: O Angular é construído em torno de boas práticas de desenvolvimento, como modularização, injeção de dependência e teste. Isso torna os aplicativos Angular mais fáceis de manter e escalar.
+        
+        3. Comunidade ativa: O Angular tem uma comunidade ativa de desenvolvedores que fornecem suporte, tutoriais e bibliotecas. Isso torna mais fácil para os desenvolvedores aprenderem e usar o Angular.
 
-     - A cardinalidade entre esta tabela e a TB11_Item é de muitos itens para 1 categoria, o que significa que vários itens do cardápio podem pertencer à 
-       mesma categoria.
+> Documentação Oficial: Referência: https://angular.io/docs/ts/latest/api/
+Guia de início rápido: https://angular.io/docs/ts/latest/tutorial/
+Tutoriais: https://angular.io/docs/ts/latest/tutorial/
+Exemplos: https://angular.io/docs/ts/latest/tutorial/
 
-***
+## 3. MySQL:
 
-### 8. TB11_Item: 
- - Armazena informações sobre os itens do cardápio, como número de item (NU_ITEM), nome, descrição, preço, imagem, número da categoria (NU_CATEGORIA) e 
-   número do status (NU_STATUS). As chaves estrangeiras estão relacionadas com as tabelas TB12_Categoria e TB13_Status.
+> O MySQL é um sistema de gerenciamento de banco de dados relacional (SGBD) de código aberto desenvolvido pela Oracle Corporation. É um dos SGBDs mais populares do mundo, sendo usado por milhões de sites e aplicativos.
 
-    #### 8.1. Relacionamento: 
+* Vantagens: 
 
-     - A cardinalidade entre esta tabela e a TB12_Categoria é de 1 item para 1 categoria, indicando que cada item pertence a uma única categoria. A 
-       cardinalidade entre esta tabela e a TB13_Status é de 1 item para 1 status, o que significa que cada item tem um único status.
+        1. Desempenho: O MySQL é conhecido por seu alto desempenho, especialmente em aplicações web.
 
-***
+        2. Facilidade de uso: O MySQL é relativamente fácil de usar, mesmo para desenvolvedores iniciantes.
+        
+        3. Segurança: O MySQL oferece uma variedade de recursos de segurança para proteger os dados.
 
-### 9. TB04_Cozinha:
- - Contém informações sobre a cozinha do restaurante, incluindo um número de cozinha (NU_COZINHA), um tipo (como cozinha principal, cozinha de 
-   sobremesas, etc.) e um número de perfil (NU_PERFIL) associado.
+        4. Custo: O MySQL é um software gratuito para uso não comercial.
 
-    #### 9.1. Relacionamento: 
-
-     - A cardinalidade entre esta tabela e a TB01_Perfil é de muitas cozinhas para 1 perfil, indicando que várias cozinhas podem ter o mesmo perfil.
-
-***
-
-### 10. TB09_Pedido: 
- - Armazena informações sobre os pedidos feitos pelos clientes, incluindo número de pedido (NU_PEDIDO), valor, quantidade, número do status (NU_STATUS), 
-   número da comanda (NU_COMANDA) e número da cozinha (NU_COZINHA). Possui relacionamentos com as tabelas TB13_Status, TB08_Comanda e TB04_Cozinha.
-
-    #### 10.1. Relacionamento: 
-
-     - A cardinalidade entre esta tabela e a TB13_Status é de muitos pedidos para 1 status, o que significa que vários pedidos podem ter o mesmo status. 
-       A cardinalidade entre esta tabela e a TB08_Comanda é de muitos pedidos para 1 comanda, o que indica que vários pedidos podem estar associados a 
-       uma única comanda. A cardinalidade entre esta tabela e a TB04_Cozinha é de muitos pedidos para 1 cozinha, o que significa que vários pedidos podem 
-       ser preparados na mesma cozinha.
-
-***
-
-### 11. TB03_Caixa: 
- - Contém informações sobre os caixas do restaurante, incluindo número de caixa (NU_CAIXA), login, senha e número de perfil (NU_PERFIL). Há uma relação 
-   com a tabela TB01_Perfil.
-
-    #### 11.1. Relacionamento: 
-
-     - A cardinalidade entre esta tabela e a TB01_Perfil é de muitos caixas para 1 perfil, o que indica que vários caixas podem ter o mesmo perfil.
-
-***
-
-### 12. TB02_Gerente: 
- - Armazena informações sobre os gerentes do restaurante, incluindo número de gerente (NU_GERENTE), nome, CPF, senha, matrícula e número de perfil 
-   (NU_PERFIL). Também possui uma relação com a tabela TB01_Perfil.
-
-    #### 12.1. Relacionamento: 
-
-     - A cardinalidade entre esta tabela e a TB01_Perfil é de muitos gerentes para 1 perfil, indicando que vários gerentes podem ter o mesmo perfil.
-
-***
-
-### 13. TB14_FeedBack:
- - Contém informações sobre o feedback dado pelos clientes, incluindo número de feedback (NU_FEEDBACK), avaliação, comentário, número do cliente 
-   (NU_CLIENTE) e número do item (NU_ITEM). Possui relacionamentos com as tabelas TB06_Cliente e TB11_Item.
-
-    #### 13.1. Relacionamento: 
-
-     - A cardinalidade entre esta tabela e a TB06_Cliente é de muitos feedbacks para 1 cliente, o que significa que um cliente pode fornecer vários 
-       feedbacks. A cardinalidade entre esta tabela e a TB11_Item é de muitos feedbacks para 1 item, indicando que um item pode receber vários feedbacks.
-
-### 14. TB10_Pedido_Item: 
-- É uma tabela de associação que relaciona pedidos a itens. Cada registro contém o número do pedido (NU_PEDIDO) e o número do item (NU_ITEM), formando 
-  uma relação muitos-para-muitos entre pedidos e itens.
-
-   #### 14.1. Relacionamento: 
-
-    - Esta tabela representa uma relação muitos-para-muitos entre pedidos e itens. A cardinalidade entre esta tabela e a TB09_Pedido é de muitos pedidos 
-      para muitos itens, o que significa que um pedido pode conter vários itens e um item pode estar em vários pedidos.
+> Documentação Oficial: Manual de referência: https://dev.mysql.com/doc/refman/8.0/en/
+Guia de início rápido: https://dev.mysql.com/doc/refman/8.0/en/tutorial.html
+Tutoriais: https://dev.mysql.com/doc/refman/8.0/en/tutorial.html
+Exemplos: https://dev.mysql.com/doc/refman/8.0/en/examples.html
 
 
+      
