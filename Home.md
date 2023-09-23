@@ -28,4 +28,21 @@
         
         3. Convenções de Estrutura de Diretórios: O Spring Boot segue convenções de estrutura de diretórios que ajudam os desenvolvedores a organizar seu código de maneira consistente e intuitiva.
 
+## 2. Angular:
+> O Angular é um framework de desenvolvimento de aplicações web de código aberto baseado em TypeScript. Ele é usado para criar aplicativos web single-page (SPAs), que são aplicativos que carregam apenas uma página inicial e, em seguida, atualizam o conteúdo da página sem recarregá-la.
+
+ * Vantagens: 
+
+        1. Desenvolvimento rápido e eficiente: O Angular fornece uma série de recursos que ajudam os desenvolvedores a criar aplicativos web rapidamente 
+           e de forma eficiente. Esses recursos incluem:
+
+             * Templates: Os templates permitem que os desenvolvedores separem a lógica da apresentação, tornando o código mais fácil de manter e entender.
+             * Data binding: O data binding permite que os desenvolvedores sincronizem os dados da view com os dados do modelo, tornando o código mais conciso e fácil de manter.
+             * Componentes: Os componentes permitem que os desenvolvedores reutilizem o código, tornando o código mais modular e gerenciável.
+
+        2. Boas práticas de desenvolvimento: O Angular é construído em torno de boas práticas de desenvolvimento, como modularização, injeção de dependência e teste. Isso torna os aplicativos Angular mais fáceis de manter e escalar.
+        
+        3. Comunidade ativa: O Angular tem uma comunidade ativa de desenvolvedores que fornecem suporte, tutoriais e bibliotecas. Isso torna mais fácil para os desenvolvedores aprenderem e usar o Angular.
+
+
       
