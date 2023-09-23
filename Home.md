@@ -28,6 +28,20 @@
         
         3. Convenções de Estrutura de Diretórios: O Spring Boot segue convenções de estrutura de diretórios que ajudam os desenvolvedores a organizar seu código de maneira consistente e intuitiva.
 
+### 1.2 API REST
+
+> Uma API REST é uma interface de programação de aplicações que segue os princípios da arquitetura REST. REST é um acrônimo de Representational State Transfer, que é um estilo de arquitetura de software que define como os recursos são representados e transferidos em uma rede.
+
+* Vantagens: 
+
+        1. Simplicidade: As APIs REST são relativamente simples de implementar e usar.
+
+        2. Portabilidade: As APIs REST são portáteis entre diferentes plataformas e linguagens de programação.
+        
+        3. Escalabilidade: As APIs REST são escaláveis ​​para lidar com um grande número de solicitações.
+      
+        4. Segurança: As APIs REST podem ser protegidas usando uma variedade de mecanismos de segurança.
+
 ## 2. Angular:
 > O Angular é um framework de desenvolvimento de aplicações web de código aberto baseado em TypeScript. Ele é usado para criar aplicativos web single-page (SPAs), que são aplicativos que carregam apenas uma página inicial e, em seguida, atualizam o conteúdo da página sem recarregá-la.
 
