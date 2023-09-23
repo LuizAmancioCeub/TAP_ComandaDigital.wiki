@@ -6,11 +6,11 @@
 
 > O backend será construído com Java e Spring Boot. Java é uma linguagem de programação amplamente usada e reconhecida por sua robustez, desempenho e escalabilidade. O Spring Boot é um framework Java que torna mais fácil e rápido desenvolver e implantar aplicativos Java.
  > - O Spring Boot fornecerá os seguintes recursos:
-   > - Injeção de dependência
-   > - Segurança
-   > - Gerenciamento de transações
-   > - Criação de APIs REST
-   > - Banco de dados
+   > 1. Injeção de dependência
+   > 2. Segurança
+   > 3. Gerenciamento de transações
+   > 4. Criação de APIs REST
+   > 5. Banco de dados
 
 
 > O MySQL será usado como banco de dados. O MySQL é um sistema de gerenciamento de banco de dados relacional popular e confiável. É adequado para armazenar informações estruturadas, como dados de cardápio, pedidos e informações do cliente.
