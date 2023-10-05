@@ -22,31 +22,8 @@
       notificações em tempo real, como alertas para garçons sobre pedidos prontos.
 
 ## Desenho da Arquitetura
- ### EXEMPLO
-   
-EX:
+![image](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/88dc85c2-e2c1-4312-bd2a-62abd00482ad)
 
-    Cliente
-    |
-    |
-    |
-    Angular
-    |
-    |
-    |
-    API REST
-    |
-    |
-    |
-    Backend
-    |
-    |
-    |
-    Spring Boot
-    |
-    |
-    |
-    MySQL
 
 ## Vantagens e Desvantagens
  - Vantagens
