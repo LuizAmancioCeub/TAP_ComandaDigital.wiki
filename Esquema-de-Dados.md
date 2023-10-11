@@ -2,7 +2,8 @@
 
 
 #  Modelagem de Dados
-![Modelagem](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/221b0bf6-b7e3-43a5-a2d7-17700b5f5b67)
+
+![modelagem_dados](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/1a252e68-4d40-475d-8762-1fe542d1125f)
 
 ## Descrição das Tabelas e Relacionamentos
 
