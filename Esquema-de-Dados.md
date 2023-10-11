@@ -18,7 +18,7 @@
 
 
 ### 2. TB05_Garcom: 
- - Armazena informações sobre os garçons, como número de garçom (NU_GARCOM), CPF, nome, telefone, matrícula e o número de perfil (NU_PERFIL) que faz 
+ - Armazena informações sobre os garçons, como número de garçom (NU_GARCOM), CPF, nome, telefone, senha e o número de perfil (NU_PERFIL) que faz 
    referência à tabela TB01_Perfil. Ela também possui uma relação com a tabela TB07_Mesa através da chave NU_GARCOM.
 
     #### 2.1. Relacionamento:
@@ -121,7 +121,7 @@
 ***
 
 ### 11. TB03_Caixa: 
- - Contém informações sobre os caixas do restaurante, incluindo número de caixa (NU_CAIXA), login, senha e número de perfil (NU_PERFIL). Há uma relação 
+ - Contém informações sobre os caixas do restaurante, incluindo número de caixa (NU_CAIXA), senha e número de perfil (NU_PERFIL). Há uma relação 
    com a tabela TB01_Perfil.
 
     #### 11.1. Relacionamento: 
@@ -131,7 +131,7 @@
 ***
 
 ### 12. TB02_Gerente: 
- - Armazena informações sobre os gerentes do restaurante, incluindo número de gerente (NU_GERENTE), nome, CPF, senha, matrícula e número de perfil 
+ - Armazena informações sobre os gerentes do restaurante, incluindo número de gerente (NU_GERENTE), nome, CPF, senha e número de perfil 
    (NU_PERFIL). Também possui uma relação com a tabela TB01_Perfil.
 
     #### 12.1. Relacionamento: 
