@@ -1,5 +1,5 @@
 ## 1. Java:
-> A linguagem Java é uma linguagem de programação de alto nível, orientada a objetos, desenvolvida pela Sun Microsystems (agora parte da Oracle Corporation) na década de 1990. Ela é conhecida por ser portátil, robusta, segura e amplamente utilizada em uma variedade de aplicações, desde desenvolvimento de software para dispositivos embarcados até desenvolvimento de aplicativos empresariais complexos.
+  > A linguagem Java é uma linguagem de programação de alto nível, orientada a objetos, desenvolvida pela Sun Microsystems (agora parte da Oracle Corporation) na década de 1990. Ela é conhecida por ser portátil, robusta, segura e amplamente utilizada em uma variedade de aplicações, desde desenvolvimento de software para dispositivos embarcados até desenvolvimento de aplicativos empresariais complexos.
 
   * Vantagens: 
 
@@ -14,16 +14,19 @@
            desenvolvimento, estruturas (frameworks) e bibliotecas de terceiros, que facilitam o desenvolvimento de aplicativos.
 
 
->  Documentação oficial: Referência da linguagem: https://docs.oracle.com/javase/8/docs/api/
-Referência da API: https://docs.oracle.com/javase/8/docs/api/java/
-Tutoriais: https://docs.oracle.com/javase/tutorial/
-Exemplos: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html
+  >  Documentação oficial: Referência da linguagem: https://docs.oracle.com/javase/8/docs/api/
+     Referência da API: https://docs.oracle.com/javase/8/docs/api/java/
+     Tutoriais: https://docs.oracle.com/javase/tutorial/
+     Exemplos: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html
 
 
 
-### 1.1 Spring Boot
+  ### 1.1 Spring Boot
 
-> Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
+    > Framework para desenvolvimento de aplicativos Java que foi projetado para simplificar e acelerar o processo de criação de aplicativos empresariais. 
+      Ele é construído sobre o framework Spring, que é amplamente conhecido no mundo do desenvolvimento Java por sua robustez e capacidade de suportar 
+      uma ampla gama de aplicações. O Spring Boot concentra-se em tornar o desenvolvimento de aplicativos Java mais fácil e rápido, fornecendo um 
+      conjunto de funcionalidades e convenções que permitem aos desenvolvedores criar aplicativos com menos configuração e esforço. 
 
  * Vantagens: 
 
@@ -52,6 +55,18 @@ Exemplos: https://spring.io/guides/gs/spring-boot/
         3. Escalabilidade: As APIs REST são escaláveis ​​para lidar com um grande número de solicitações.
       
         4. Segurança: As APIs REST podem ser protegidas usando uma variedade de mecanismos de segurança.
+
+### 1.3 Maven
+
+  > Maven é uma ferramenta de automação de compilação utilizada primariamente em projetos Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos diferentes em um modo diferente. Também é utilizada para construir e gerenciar projetos escritos em C#, Ruby, Scala e outras linguagens. O Maven é específico para projetos Java, portanto, é importante ter conhecimento sólido na linguagem. Conhecimento em XML: O Maven usa arquivos XML para configuração, então é importante ter familiaridade com a sintaxe e estrutura desta linguagem.
+
+### 1.4 Lombook
+
+  > Lombook é uma ferramenta de automação de compilação utilizada primariamente em projetos Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos diferentes em um modo diferente. Também é utilizada para construir e gerenciar projetos escritos em C#, Ruby, Scala e outras linguagens. O Lombok é uma biblioteca Java focada em produtividade e redução de código boilerplate que, por meio de anotações adicionadas ao nosso código, ensinamos o compilador (maven ou gradle) durante o processo de compilação a criar código Java.
+
+### 1.5 Postman
+
+  > Postman é uma ferramenta popular usada por desenvolvedores e equipes de desenvolvimento de software para testar, documentar e colaborar em APIs (Application Programming Interfaces). Ele oferece uma interface gráfica amigável que permite enviar solicitações HTTP para APIs e receber as respostas correspondentes. O Postman possui uma runtime baseada no Node. js, então você pode escrever esses scripts utilizando JavaScript! Um exemplo de uso dos scripts é criar getters & setters para variáveis e transitá-las entre as requests.
 
 ## 2. Angular:
 > O Angular é um framework de desenvolvimento de aplicações web de código aberto baseado em TypeScript. Ele é usado para criar aplicativos web single-page (SPAs), que são aplicativos que carregam apenas uma página inicial e, em seguida, atualizam o conteúdo da página sem recarregá-la.
