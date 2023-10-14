@@ -5,7 +5,7 @@
 
 ![modelagem_dados](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/6881451e-7264-486e-bf97-47370b8b8ea0)
 
-## Descrição das Tabelas e Relacionamentos
+## Descrição das Entidades e Relacionamentos
 
 ### 1. TB01_Perfil:
  - Armazena informações sobre os perfis de usuário. Cada perfil tem um número de perfil (NU_PERFIL) e um nome de perfil (PERFIL). Isso pode ser usado para categorizar os usuários, como garçons, gerentes, caixas, etc.
