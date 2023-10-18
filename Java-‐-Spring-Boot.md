@@ -13,29 +13,29 @@
   ### - Dependências
   
   #### 1. Spring Web: 
-                     O Spring WEB é um framework que nos auxilia no desenvolvimento de aplicações web. Com ele, nós conseguimos ter facilidade e 
-                     flexibilidade para trabalhar com requisições web. Utiliza o padrão MVC(Model-View-Controller) que sugere uma maneira para você 
-                     pensar na divisão de responsabilidades, principalmente dentro de um software web, dividindo as camadas em model, view, controller. 
-                     Com ele podemos separar o código relativo à interface do usuário das regras de negócio. 
+                   O Spring WEB é um framework que nos auxilia no desenvolvimento de aplicações web. Com ele, nós conseguimos ter facilidade e 
+                   flexibilidade para trabalhar com requisições web. Utiliza o padrão MVC(Model-View-Controller) que sugere uma maneira para você 
+                   pensar na divisão de responsabilidades, principalmente dentro de um software web, dividindo as camadas em model, view, controller. 
+                   Com ele podemos separar o código relativo à interface do usuário das regras de negócio. 
 
-                     Ele já possui as principais funcionalidades que precisamos para o desenvolvimento: atender as requisições HTTP, delegar 
-                     responsabilidades de processamento de dados para outros componentes e preparar as respostas HTTP.
+                   Ele já possui as principais funcionalidades que precisamos para o desenvolvimento: atender as requisições HTTP, delegar 
+                   responsabilidades de processamento de dados para outros componentes e preparar as respostas HTTP.
 
 
   #### 2. Spring Data JPA:
-                     Este projeto facilita a criação de repositórios, sendo responsável por sua implementação, ou seja, da camada de persistência de 
-                     dados, oferecendo funcionalidades para o acesso ao banco de dados.
+                   Este projeto facilita a criação de repositórios, sendo responsável por sua implementação, ou seja, da camada de persistência de 
+                   dados, oferecendo funcionalidades para o acesso ao banco de dados.
 
-                     Basicamente, ele adiciona uma camada extra sobre o JPA Provider, onde este módulo contém uma camada chamada Repositórios 
-                     (JpaRepository). Essa camada dá suporte à criação de repositórios estendendo as interfaces do Spring Data.     
+                   Basicamente, ele adiciona uma camada extra sobre o JPA Provider, onde este módulo contém uma camada chamada Repositórios 
+                   (JpaRepository). Essa camada dá suporte à criação de repositórios estendendo as interfaces do Spring Data.     
 
   #### 3. MySQL Driver:
-                     Driver do SGDB SQL que irá ser utilizado.
+                   Driver do SGDB SQL que irá ser utilizado.
 
   #### 4. Lombock:
-                     O projeto Lombok é uma biblioteca Java que visa a diminuição de código boilerplate e aumento da produtividade no desenvolvimento, 
-                     ela consegue fazer isso “plugando” código no momento de build do projeto.
+                   O projeto Lombok é uma biblioteca Java que visa a diminuição de código boilerplate e aumento da produtividade no desenvolvimento, 
+                   ela consegue fazer isso “plugando” código no momento de build do projeto.
 
-                     Dessa maneira você como pessoa que esta desenvolvendo o projeto não terá mais que ficar escrevendo mêtodos getters e setters, basta 
-                     apenas adicionar as anotações do Lombok em sua classe que no momento do build o Lombok irá gerar o código necessário e então inclui- 
-                     lo no arquivo .class gerado.
+                   Dessa maneira você como pessoa que esta desenvolvendo o projeto não terá mais que ficar escrevendo mêtodos getters e setters, basta 
+                   apenas adicionar as anotações do Lombok em sua classe que no momento do build o Lombok irá gerar o código necessário e então inclui- 
+                   lo no arquivo .class gerado.
