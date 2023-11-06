@@ -8,7 +8,9 @@
 
 ## Spring
   - Para gerar o projeto Spring foi usado o [Spring Initializr](https://start.spring.io/)
-   ![image](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/c97e7d89-a60b-40f9-9169-4fe68f628642)
+   
+   ![SpringDependecies](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/c9201729-311f-40de-b459-24c99be3110e)
+
   
   ### - Dependências
   
