@@ -29,15 +29,48 @@
                    dados, oferecendo funcionalidades para o acesso ao banco de dados.
 
                    Basicamente, ele adiciona uma camada extra sobre o JPA Provider, onde este módulo contém uma camada chamada Repositórios 
-                   (JpaRepository). Essa camada dá suporte à criação de repositórios estendendo as interfaces do Spring Data.     
+                   (JpaRepository). Essa camada dá suporte à criação de repositórios estendendo as interfaces do Spring Data.   
 
-  #### 3. MySQL Driver:
+  #### 3. Spring Security:
+                   Framework do projeto Spring que possui um sistema de autenticação e autorização de alto nível e altamente customizável para aplicações 
+                   Java.
+                   O framework inclusive é a solução oficial para implementação de recursos de segurança em aplicações Spring Boot, porém ele também pode 
+                   ser utilizado em conjunto com outros frameworks.
+                   
+                   - Autenticação : É o login da aplicação. Trata-se da etapa de verificação se um determinado usuário possui credenciais válidas para 
+                                    acessar a nossa aplicação. 
+
+                   - Autorização: É o processo que acontece depois da autenticação. É o momento onde a aplicação verifica se o usuário atualmente 
+                                  autenticado tem permissão de acesso a um determinado recurso.
+
+ #### 4. Spring Hateoas:
+                 Spring-HATEOAS é uma biblioteca de APIs que podemos usar para criar representações REST que seguem o padrão HATEOAS.
+
+                 HATEOAS ou (Hypertext as the Engine of Application State) é um modelo que permite que você navegue entre seus endpoints de forma 
+                 dinâmica através de links e URLs e sem precisar do conhecimento prévio sobre a API. Nesse caso o cliente descobrirá as URLs conforme 
+                 navega entre seus recursos.
+
+  #### 5. Validation:
+                 Especificação [Java](https://blog.engdb.com.br/java-vs-kotlin/) que tem a finalidade de lidar com as validações de dados de um modo 
+                 centralizado, tendo em vista que elas são integradas ao código a partir de anotações. Com isso, você torna as informações muito mais 
+                 consistentes em várias camadas, o que melhora a eficiência das respostas em requisições que têm algum problema.  
+                 
+  #### 6. MySQL Driver:
                    Driver do SGDB SQL que irá ser utilizado.
 
-  #### 4. Lombock:
+  #### 7. Lombock:
                    O projeto Lombok é uma biblioteca Java que visa a diminuição de código boilerplate e aumento da produtividade no desenvolvimento, 
                    ela consegue fazer isso “plugando” código no momento de build do projeto.
 
                    Dessa maneira você como pessoa que esta desenvolvendo o projeto não terá mais que ficar escrevendo mêtodos getters e setters, basta 
                    apenas adicionar as anotações do Lombok em sua classe que no momento do build o Lombok irá gerar o código necessário e então inclui- 
                    lo no arquivo .class gerado.
+
+ #### 8. Spring Boot Dev Tools:
+                  Spring Boot Devtools é um conjunto de funcionalidades que auxilia no desenvolvimento da aplicação. Como, por exemplo, restart 
+                  automático da aplicação quando ocorre alguma mudança no código.
+                  
+                  Obs:  A dependência Spring Boot Dev Tools ela é útil somente para o desenvolvimento do projeto.
+
+ ### Arquitetura do Projeto Spring
+  ![181ab324-d8b6-47b9-99e3-36f061a0b3bf](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/21d86159-d605-4517-85ac-c65114192312)
