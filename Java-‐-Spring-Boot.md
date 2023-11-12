@@ -72,5 +72,5 @@
                   
                   Obs:  A dependência Spring Boot Dev Tools ela é útil somente para o desenvolvimento do projeto.
 
- ### Arquitetura do Projeto Spring
+ ### - Arquitetura do Projeto Spring
   ![181ab324-d8b6-47b9-99e3-36f061a0b3bf](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/21d86159-d605-4517-85ac-c65114192312)
