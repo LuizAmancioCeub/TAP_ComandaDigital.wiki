@@ -3,7 +3,7 @@
 
 #  Modelagem de Dados
 
-![image](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/69826643-129e-49ec-b12d-fe0a12389ee2)
+![image](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/81247ae2-ed34-49e1-8d69-316c5ee83166)
 
 ## Descrição das Entidades e Relacionamentos
 
