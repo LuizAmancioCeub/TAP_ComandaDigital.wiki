@@ -74,3 +74,18 @@
 
  ### - Arquitetura do Projeto Spring
   ![181ab324-d8b6-47b9-99e3-36f061a0b3bf](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/21d86159-d605-4517-85ac-c65114192312)
+
+Models:
+Este pacote contém as classes que representam entidades de negócios ou objetos de dados. São mapeadas para tabelas em um banco de dados relacional.
+
+Controllers:
+Este pacote contém as classes responsáveis por receber as requisições HTTP, interagir com os objetos de serviço e fornecer as respostas adequadas. Controllers lidam com a entrada e a saída da aplicação.
+
+Services:
+Este pacote contém as classes de serviço. Essas classes contêm a lógica de negócios da aplicação. Elas são chamadas pelos controllers para realizar operações específicas e podem orquestrar chamadas a vários repositórios.
+
+Repositories:
+Este pacote contém as interfaces ou classes que fornecem métodos para acessar o banco de dados. Eles encapsulam a lógica de acesso a dados e fornecem uma camada de abstração sobre o sistema de armazenamento de dados.
+
+Dtos (Data Transfer Objects):
+Este pacote contém classes que representam objetos usados para transferir dados entre camadas ou módulos da sua aplicação. Eles são usados para modelar a entrada e saída das operações do controller.
