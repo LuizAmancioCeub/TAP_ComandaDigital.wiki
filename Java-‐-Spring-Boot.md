@@ -89,3 +89,21 @@ Este pacote contém as interfaces ou classes que fornecem métodos para acessar 
 
 Dtos (Data Transfer Objects):
 Este pacote contém classes que representam objetos usados para transferir dados entre camadas ou módulos da sua aplicação. Eles são usados para modelar a entrada e saída das operações do controller.
+
+Infra.Security:
+Responsável por lidar com questões relacionadas à segurança, autenticação e autorização. Ele é crucial para proteger os recursos da aplicação, garantindo que apenas usuários autenticados e autorizados possam acessar determinadas funcionalidades.
+ 
+![image](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/c20e34f3-ff32-47cd-88e2-7e0059ac252c)
+
+
+ > AuthService: Classe que implementa a interface UserDetailsService do Spring Security. Essa classe é responsável por carregar detalhes 
+   do usuário durante o processo de autenticação, como buscar informações do usuário no banco de dados.
+
+ > SecurityConfig: Classe de configuração onde são definidas as configurações de segurança para a aplicação. Configurações como quem 
+   pode acessar determinados endpoints, configurações de sessão, entre outras.
+
+ > SecurityFilter: Filtro que é executado em cada requisição HTTP para aplicar lógica de segurança. Usado para validar tokens, configurar o 
+   contexto de segurança e realizar outras tarefas relacionadas à segurança.
+
+ > TokenService: Classe responsável por gerar e validar tokens de autenticação, utilizados em cenários de autenticação stateless, como o 
+   uso de JWT (JSON Web Tokens).
