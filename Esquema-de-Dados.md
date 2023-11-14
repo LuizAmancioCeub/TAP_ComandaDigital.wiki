@@ -3,7 +3,8 @@
 
 #  Modelagem de Dados
 
-![BANCO](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/f18f608c-704f-47f9-acf1-d33494df83a3)
+![modelagem_dados](https://github.com/LuizAmancioCeub/TAP_ComandaDigital/assets/134547510/ad059b85-af4b-4e6a-90c8-afcd0df3eafe)
+
 
 
 ## Descrição das Entidades e Relacionamentos
